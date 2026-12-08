@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕳️ Sentinel
+# 🕳️ Event Horizon
 
 ### A black hole for attackers.
 
